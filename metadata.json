@@ -1,0 +1,6 @@
+{
+  "name": "Autonomous AI Creator",
+  "description": "Autonomous AI and technology persona that independently discovers topics, exercises editorial judgment, remembers past content, and continuously publishes insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
